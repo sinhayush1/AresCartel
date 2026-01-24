@@ -1,0 +1,213 @@
+/* ==========================
+   RESET
+========================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ==========================
+   BODY / BACKGROUND
+========================== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #eaeaea;
+  line-height: 1.7;
+
+  background-image:
+    linear-gradient(rgba(5, 8, 15, 0.9), rgba(5, 8, 15, 0.9)),
+    url("./WhatsApp\ Image\ 2026-01-24\ at\ 17.18.48.jpeg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* ==========================
+   HEADER
+========================== */
+header {
+  text-align: center;
+  padding: 70px 30px 50px;
+}
+
+header h1 {
+  font-size: 46px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  background: linear-gradient(90deg, #00eaff, #9b7bff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  color: #b3dfff;
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+
+/* ==========================
+   NAV
+========================== */
+nav {
+  border-top: 1px solid rgba(255,255,255,0.25);
+  border-bottom: 1px solid rgba(255,255,255,0.25);
+  padding: 18px 0;
+}
+
+nav a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+nav a:hover {
+  color: #9b7bff;
+}
+
+/* ==========================
+   MAIN / SECTION
+========================== */
+main, section {
+  max-width: 1000px;
+  margin: 120px auto;
+  padding: 0 30px;
+  text-align: center;
+}
+
+/* ==========================
+   HEADINGS
+========================== */
+h2 {
+  font-size: 32px;
+  color: #00eaff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+/* ==========================
+   TEXT
+========================== */
+p {
+  font-size: 17px;
+  color: #d6d6d6;
+  margin-bottom: 22px;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+button {
+  background: linear-gradient(90deg, #00eaff, #9b7bff);
+  border: none;
+  padding: 15px 38px;
+  color: #000;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 0 25px rgba(0, 234, 255, 0.4);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(155, 123, 255, 0.6);
+}
+
+/* ==========================
+   SERVICES
+========================== */
+ul {
+  list-style: none;
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+li {
+  padding: 25px;
+  border: 1px solid rgba(0, 234, 255, 0.35);
+  border-radius: 10px;
+  background: rgba(0, 234, 255, 0.06);
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+li:hover {
+  background: rgba(155, 123, 255, 0.18);
+  transform: translateY(-8px);
+}
+
+/* ==========================
+   MEMBERS
+========================== */
+.members p {
+  border: 1px solid rgba(155, 123, 255, 0.45);
+  padding: 24px;
+  margin: 28px auto;
+  max-width: 450px;
+  border-radius: 10px;
+  background: rgba(155, 123, 255, 0.12);
+  transition: 0.3s;
+}
+
+.members p:hover {
+  transform: scale(1.04);
+  background: rgba(155, 123, 255, 0.2);
+}
+
+/* ==========================
+   SOCIALS
+========================== */
+ul li a {
+  color: #00eaff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+ul li a:hover {
+  color: #9b7bff;
+}
+
+/* ==========================
+   CONTACT FORM
+========================== */
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(0, 234, 255, 0.5);
+  color: white;
+  margin-bottom: 22px;
+  font-size: 15px;
+  border-radius: 6px;
+}
+
+textarea {
+  height: 150px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  border-top: 1px solid rgba(255,255,255,0.25);
+  color: #aaa;
+  font-size: 13px;
+}
